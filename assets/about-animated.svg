@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="1702" viewBox="0 0 640 1702" role="img" aria-labelledby="title rest">
+ <title id="title">codesmash77 — Full-stack product engineering</title>
+ <desc id="rest">An illustrated portfolio card showing DinerForged, CryptoVerse, VaultFlow, and CalcXG, the working stack, and a note on building for real-world conditions. A plain-text version and project links follow the graphic.</desc>
+ <defs>
+  <linearGradient id="ink" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#22171e"/><stop offset=".24" stop-color="#121016"/><stop offset="1" stop-color="#161219"/></linearGradient>
+  <radialGradient id="flare"><stop stop-color="#833143" stop-opacity=".39"/><stop offset="1" stop-color="#30161f" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" fill="none" stroke="#d5a0a9" stroke-opacity=".11"/></pattern>
+  <clipPath id="frame"><path d="M0 18 18 0h602l20 20v1664l-18 18H20L0 1682Z"/></clipPath>
+ </defs>
+ <style>
+  text{font-family:Arial,Helvetica,sans-serif}
+  .code{fill:#c9aeb8;font:700 17px ui-monospace,monospace;letter-spacing:1.8px}
+  .handle{fill:#fff5ed;font-size:53px;font-weight:800;letter-spacing:-1.3px}
+  .subtitle{fill:#f9e8e5;font-size:31px;font-weight:700}
+  .copy{fill:#eadde2;font-size:26px}
+  .section{fill:#fff5ed;font-size:36px;font-weight:800;letter-spacing:-.8px}
+  .project{fill:#fff2eb;font-size:34px;font-weight:700}
+  .index{fill:#eda2af;font:700 19px ui-monospace,monospace;letter-spacing:2px}
+  .bay{fill:#1b171f;stroke:#56404a;stroke-width:1.45}
+  .trace{fill:none;stroke:#845461;stroke-width:1.5}
+  .signal{fill:none;stroke:#ff667d;stroke-width:3;stroke-dasharray:6 250;animation:signal 9s linear infinite}
+  .ring{transform-origin:48px 48px;animation:breathe 9s ease-in-out infinite}
+  .slash{animation:slash 8s ease-in-out infinite}
+  @keyframes signal{from{stroke-dashoffset:12}to{stroke-dashoffset:-244}}
+  @keyframes breathe{0%,100%{transform:scale(1);opacity:.84}50%{transform:scale(1.035);opacity:1}}
+  @keyframes slash{0%,100%{opacity:.88}52%{opacity:1}}
+  @media (prefers-reduced-motion:reduce){.signal,.ring,.slash{animation:none!important}}
+ </style>
+ <g clip-path="url(#frame)">
+  <path d="M0 0h640v1702H0Z" fill="#141119"/>
+  <path d="M0 0h640v1702H0Z" fill="url(#ink)"/>
+  <path d="M0 0h640v1702H0Z" fill="url(#grid)"/>
+  <ellipse cx="320" cy="111" rx="315" ry="201" fill="url(#flare)"/>
+  <path d="M28 58h99l42 42h72M612 58h-99l-42 42h-72M25 131h115l22-21h71M615 131H500l-22-21h-71" class="trace" fill="none" stroke="#845461" stroke-width="1.5"/>
+  <path d="M28 58h99l42 42h72M612 58h-99l-42 42h-72" class="signal" fill="none" stroke="#ff667d" stroke-width="3" stroke-dasharray="6 250"/>
+  <g fill="#ff667d"><circle cx="241" cy="100" r="4"/><circle cx="399" cy="100" r="4"/></g>
+  <text x="33" y="35" class="code" fill="#c9aeb8" font-family="monospace" font-weight="700" font-size="17" letter-spacing="1.8">BUILD LOG</text>
+  <text x="607" y="35" text-anchor="end" class="code" fill="#c9aeb8" font-family="monospace" font-weight="700" font-size="17" letter-spacing="1.8">SIGNAL / 01</text>
+  <g transform="translate(272 48)">
+   <path fill="#141116" d="M8 1h65l22 22v65l-7 7H23L1 73V8z"/>
+   <path fill="none" stroke="#64505d" stroke-width="2" d="M9 2h64l21 21v64l-7 7H23L2 73V9z"/>
+   <g class="ring">
+    <path fill="none" stroke="#f4ede4" stroke-width="6" d="M28 69a29 29 0 0 1 31-48m14 12a29 29 0 0 1-34 43"/>
+    <path fill="none" stroke="#7f606c" stroke-width="1.2" d="M18 59a33 33 0 0 1 39-44m20 28a33 33 0 0 1-25 38"/>
+   </g>
+   <g class="slash">
+    <path fill="#ff5269" d="M9 59 86 28 77 41 20 64z"/>
+    <path fill="#f4ede4" d="m55 47 20-9-6 5-14 5z"/>
+    <path fill="#ff5269" d="m25 22 7-7-2 8zm45 54 9-5-3 7z"/>
+   </g>
+  </g>
+  <text x="320" y="204" text-anchor="middle" class="handle" fill="#fff5ed" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="53" letter-spacing="-1.3">codesmash77</text>
+  <text x="320" y="250" text-anchor="middle" class="subtitle" fill="#f9e8e5" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="31">Full-stack product engineering</text>
+  <text x="320" y="289" class="copy" fill="#eadde2" font-family="Arial, Helvetica, sans-serif" font-size="26" text-anchor="middle"><tspan x="320" dy="0">Data-informed interfaces, offline-first</tspan><tspan x="320" dy="31">tools, and the details that make them</tspan><tspan x="320" dy="31">feel good to use.</tspan></text>
+  <path d="M160 368h306l14 14v37H160Z" fill="#38212b" stroke="#df8292"/>
+  <text x="320" y="400" text-anchor="middle" fill="#ffe4e7" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">Explore the portfolio →</text>
+  <path d="M32 453h576" stroke="#634650" />
+  <text x="32" y="477" class="section" fill="#fff5ed" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="800" letter-spacing="-.8">Selected builds</text>
+  
+    <g>
+      <path d="M32 492H591l17 17v130H32Z" class="bay" fill="#1b171f" stroke="#56404a" stroke-width="1.45"/>
+      <path d="M32 529v-37h38" fill="none" stroke="#db687b" stroke-width="2" opacity=".62"/>
+      <text x="63" y="539" class="project" fill="#fff2eb" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700">DinerForged</text>
+      <text x="573" y="533" text-anchor="end" class="index" fill="#eda2af" font-family="monospace" font-size="19" font-weight="700" letter-spacing="2">01</text>
+      <text x="63" y="578" class="copy" fill="#eadde2" font-family="Arial, Helvetica, sans-serif" font-size="26" ><tspan x="63" dy="0">Recipe discovery and meal planning,</tspan><tspan x="63" dy="32">with an interactive kitchen workflow.</tspan></text>
+    </g>
+    <g>
+      <path d="M32 652H591l17 17v162H32Z" class="bay" fill="#1b171f" stroke="#56404a" stroke-width="1.45"/>
+      <path d="M32 689v-37h38" fill="none" stroke="#db687b" stroke-width="2" opacity=".62"/>
+      <text x="63" y="699" class="project" fill="#fff2eb" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700">CryptoVerse</text>
+      <text x="573" y="693" text-anchor="end" class="index" fill="#eda2af" font-family="monospace" font-size="19" font-weight="700" letter-spacing="2">02</text>
+      <text x="63" y="738" class="copy" fill="#eadde2" font-family="Arial, Helvetica, sans-serif" font-size="26" ><tspan x="63" dy="0">A market terminal with CoinLore data,</tspan><tspan x="63" dy="32">market comparisons, and a historical</tspan><tspan x="63" dy="32">returns calculator.</tspan></text>
+    </g>
+    <g>
+      <path d="M32 844H591l17 17v162H32Z" class="bay" fill="#1b171f" stroke="#56404a" stroke-width="1.45"/>
+      <path d="M32 881v-37h38" fill="none" stroke="#db687b" stroke-width="2" opacity=".62"/>
+      <text x="63" y="891" class="project" fill="#fff2eb" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700">VaultFlow</text>
+      <text x="573" y="885" text-anchor="end" class="index" fill="#eda2af" font-family="monospace" font-size="19" font-weight="700" letter-spacing="2">03</text>
+      <text x="63" y="930" class="copy" fill="#eadde2" font-family="Arial, Helvetica, sans-serif" font-size="26" ><tspan x="63" dy="0">A woodland-inspired budget tracker.</tspan><tspan x="63" dy="32">The public build keeps its ledger</tspan><tspan x="63" dy="32">in the browser.</tspan></text>
+    </g>
+    <g>
+      <path d="M32 1036H591l17 17v162H32Z" class="bay" fill="#1b171f" stroke="#56404a" stroke-width="1.45"/>
+      <path d="M32 1073v-37h38" fill="none" stroke="#db687b" stroke-width="2" opacity=".62"/>
+      <text x="63" y="1083" class="project" fill="#fff2eb" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700">CalcXG</text>
+      <text x="573" y="1077" text-anchor="end" class="index" fill="#eda2af" font-family="monospace" font-size="19" font-weight="700" letter-spacing="2">04</text>
+      <text x="63" y="1122" class="copy" fill="#eadde2" font-family="Arial, Helvetica, sans-serif" font-size="26" ><tspan x="63" dy="0">A responsive scientific calculator with</tspan><tspan x="63" dy="32">degree and radian modes, keyboard</tspan><tspan x="63" dy="32">input, and calculation history.</tspan></text>
+    </g>
+  <path d="M32 1250h576" stroke="#634650" />
+  <text x="32" y="1300" class="section" fill="#fff5ed" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="800" letter-spacing="-.8">Working stack</text>
+  <text x="54" y="1347" class="copy" fill="#eadde2" font-family="Arial, Helvetica, sans-serif" font-size="26" ><tspan x="54" dy="0">Interfaces: React, TypeScript, Next.js, Vite</tspan><tspan x="54" dy="43">Local-first data: IndexedDB, service workers</tspan><tspan x="54" dy="43">Services: Node.js, Rust, Axum, SQL</tspan></text>
+  <path d="M32 1469h576" stroke="#634650" />
+  <text x="53" y="1525" class="copy" fill="#eadde2" font-family="Arial, Helvetica, sans-serif" font-size="26" ><tspan x="53" dy="0">I’m interested in how products work</tspan><tspan x="53" dy="32">when assumptions stop holding: slow</tspan><tspan x="53" dy="32">connections, imperfect data, and the</tspan><tspan x="53" dy="32">person using a phone at the end of</tspan><tspan x="53" dy="32">a long day.</tspan></text>
+  <text x="320" y="1682" text-anchor="middle" class="code" fill="#c9aeb8" font-family="monospace" font-weight="700" font-size="17" letter-spacing="1.8">BUILD LOG / CODESMASH77</text>
+ </g>
+ <path d="M.75 18 18 .75h602l19.25 19.25v1664l-18 17.25H20L.75 1682Z" fill="none" stroke="#996171" stroke-width="1.5"/>
+</svg>
+
