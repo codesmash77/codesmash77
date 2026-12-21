@@ -106,12 +106,12 @@
     <text x="96" y="1106" class="display project">PlotFlip</text>
     <text x="96" y="1144" class="copy"><tspan x="96">Six pass-and-play party games.</tspan><tspan x="96" dy="33">13,155 words. Play offline.</tspan></text>
     <g aria-hidden="true" transform="translate(531 1083) scale(.54)">
-      <path d="M20 2h56l18 18v56L76 94H20L2 76V20z" fill="#100e12" stroke="#52434d" stroke-width="2"/>
-      <path d="M17 17h16m46 62H63" fill="none" stroke="#95828b" stroke-width="2" stroke-linecap="square" opacity=".72"/>
-      <path d="M47 77 80 28l5-5-6 25-13 9 13-3-6 12-16 8-12 14z" fill="#ff3d60"/>
-      <path d="M25 24 54 15l17 11-3 17-15 11-14 3v15l-14 8zm14 9v13l12-4 5-8-6-4z" fill="#fff3e7" fill-rule="evenodd"/>
-      <path d="m58 47 10-13-2 9-13 11-14 3v15l-9 5 5-23z" fill="#d3c1bc"/>
-      <path d="m67 57 11-11-4 10-11 9-10 5z" fill="#ff8290"/>
+      <path d="M20 2h56l18 18v56L76 94H20L2 76V20z" fill="#100e17" stroke="#645381" stroke-width="2"/>
+      <path d="M17 17h16m46 62H63" fill="none" stroke="#ad98d5" stroke-width="2" stroke-linecap="square" opacity=".72"/>
+      <path d="M47 77 80 28l5-5-6 25-13 9 13-3-6 12-16 8-12 14z" fill="#9d62ef"/>
+      <path d="M25 24 54 15l17 11-3 17-15 11-14 3v15l-14 8zm14 9v13l12-4 5-8-6-4z" fill="#f8efff" fill-rule="evenodd"/>
+      <path d="m58 47 10-13-2 9-13 11-14 3v15l-9 5 5-23z" fill="#c7b5df"/>
+      <path d="m67 57 11-11-4 10-11 9-10 5z" fill="#aaf577"/>
     </g>
 
     <g transform="translate(0 140)">
