@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="1494" viewBox="0 0 640 1494" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="1634" viewBox="0 0 640 1634" role="img" aria-labelledby="title description">
   <title id="title">codesmash77 — Full-stack product engineering</title>
-  <desc id="description">An illustrated profile with four selected builds, the working stack, and a short note on building for real-world conditions. Plain-text details and project links follow in the README.</desc>
+  <desc id="description">An illustrated profile with five selected builds including PlotFlip, the working stack, and a short note on building for real-world conditions. Plain-text details and project links follow in the README.</desc>
   <defs>
     <linearGradient id="paper" x2=".18" y2="1">
       <stop stop-color="#19171e"/><stop offset=".27" stop-color="#10121a"/><stop offset=".78" stop-color="#15151e"/><stop offset="1" stop-color="#1b151d"/>
@@ -20,7 +20,7 @@
     <radialGradient id="disc" cx=".42" cy=".32" r=".7">
       <stop stop-color="#10131b"/><stop offset=".81" stop-color="#181725"/><stop offset="1" stop-color="#2c1a2a"/>
     </radialGradient>
-    <clipPath id="crop"><rect x="1" y="1" width="638" height="1492" rx="23"/></clipPath>
+    <clipPath id="crop"><rect x="1" y="1" width="638" height="1632" rx="23"/></clipPath>
   </defs>
   <style>
     text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;fill:#f5eee6}
@@ -46,8 +46,8 @@
     @media (prefers-reduced-motion:reduce){.flow,.drift,.ember{animation:none!important}}
   </style>
   <g clip-path="url(#crop)">
-    <rect width="640" height="1494" fill="#14141d"/>
-    <rect width="640" height="1494" fill="url(#paper)"/>
+    <rect width="640" height="1634" fill="#14141d"/>
+    <rect width="640" height="1634" fill="url(#paper)"/>
     <ellipse cx="531" cy="114" rx="228" ry="234" fill="url(#eclipse-halo)"/>
     <g aria-hidden="true">
       <g class="drift">
@@ -67,8 +67,10 @@
         <path class="track" d="M600 437C608 536 570 589 590 687s75 141 23 249-33 157 22 240m-16-741c12 94-25 159-9 243s70 142 23 248-41 166 22 256"/>
         <path class="flow second" d="M600 437C608 536 570 589 590 687s75 141 23 249-33 157 22 240"/>
       </g>
+      <g transform="translate(0 140)">
       <path class="track" d="M-40 1397c140 93 274 115 404 68s174-124 305-65m-705 17c141 103 276 100 402 58s188-111 304-55" opacity=".63"/>
       <path class="flow second" d="M-40 1397c140 93 274 115 404 68s174-124 305-65" opacity=".55"/>
+      </g>
     </g>
     <text x="46" y="56" class="folio">BUILD LOG</text>
     <text x="594" y="56" text-anchor="end" class="folio">01 / SELECTED WORK</text>
@@ -81,8 +83,8 @@
 
     <path d="M46 421H594" class="fine"/>
     <text x="46" y="479" class="display section">Selected builds</text>
-    <text x="593" y="478" text-anchor="end" class="folio">01—04</text>
-    <path d="M46 507H594M46 639H594M46 778H594M46 917H594M46 1061H594" class="fine"/>
+    <text x="593" y="478" text-anchor="end" class="folio">01—05</text>
+    <path d="M46 507H594M46 639H594M46 778H594M46 917H594M46 1061H594M46 1201H594" class="fine"/>
 
     <text x="47" y="552" class="number">01</text>
     <text x="96" y="552" class="display project">DinerForged</text>
@@ -100,11 +102,25 @@
     <text x="96" y="961" class="display project">CalcXG</text>
     <text x="96" y="999" class="copy"><tspan x="96">Scientific calculator with DEG/RAD modes,</tspan><tspan x="96" dy="33">keyboard input, and calculation history.</tspan></text>
 
+    <text x="47" y="1106" class="number">05</text>
+    <text x="96" y="1106" class="display project">PlotFlip</text>
+    <text x="96" y="1144" class="copy"><tspan x="96">Six pass-and-play party games.</tspan><tspan x="96" dy="33">13,155 words. Play offline.</tspan></text>
+    <g aria-hidden="true" transform="translate(531 1083) scale(.54)">
+      <path d="M20 2h56l18 18v56L76 94H20L2 76V20z" fill="#100e12" stroke="#52434d" stroke-width="2"/>
+      <path d="M17 17h16m46 62H63" fill="none" stroke="#95828b" stroke-width="2" stroke-linecap="square" opacity=".72"/>
+      <path d="M47 77 80 28l5-5-6 25-13 9 13-3-6 12-16 8-12 14z" fill="#ff3d60"/>
+      <path d="M25 24 54 15l17 11-3 17-15 11-14 3v15l-14 8zm14 9v13l12-4 5-8-6-4z" fill="#fff3e7" fill-rule="evenodd"/>
+      <path d="m58 47 10-13-2 9-13 11-14 3v15l-9 5 5-23z" fill="#d3c1bc"/>
+      <path d="m67 57 11-11-4 10-11 9-10 5z" fill="#ff8290"/>
+    </g>
+
+    <g transform="translate(0 140)">
     <text x="46" y="1122" class="display section">Working stack</text>
     <text x="46" y="1170" class="copy"><tspan x="46">React, TypeScript, Next.js, Vite</tspan><tspan x="46" dy="37">IndexedDB, service workers</tspan><tspan x="46" dy="37">Node.js, Rust, Axum, SQL</tspan></text>
 
     <path d="M46 1281h46" stroke="#eda5b1" stroke-width="2"/>
     <text x="46" y="1333" class="copy"><tspan x="46">I’m interested in what happens when</tspan><tspan x="46" dy="34">assumptions stop holding: slow connections,</tspan><tspan x="46" dy="34">imperfect data, and someone using a phone</tspan><tspan x="46" dy="34">at the end of a long day.</tspan></text>
+    </g>
   </g>
-  <rect x="1" y="1" width="638" height="1492" rx="23" fill="none" stroke="#746078" stroke-width="1.4"/>
+  <rect x="1" y="1" width="638" height="1632" rx="23" fill="none" stroke="#746078" stroke-width="1.4"/>
 </svg>
