@@ -104,7 +104,7 @@
 
     <text x="47" y="1106" class="number">05</text>
     <text x="96" y="1106" class="display project">PlotFlip</text>
-    <text x="96" y="1144" class="copy"><tspan x="96">Six pass-and-play party games.</tspan><tspan x="96" dy="33">13,155 words. Play offline.</tspan></text>
+    <text x="96" y="1144" class="copy"><tspan x="96">Twelve pass-and-play games.</tspan><tspan x="96" dy="33">13,155 words. Play offline.</tspan></text>
     <g aria-hidden="true" transform="translate(531 1083) scale(.54)">
       <path d="M20 2h56l18 18v56L76 94H20L2 76V20z" fill="#100e17" stroke="#645381" stroke-width="2"/>
       <path d="M17 17h16m46 62H63" fill="none" stroke="#ad98d5" stroke-width="2" stroke-linecap="square" opacity=".72"/>

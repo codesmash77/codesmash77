@@ -20,7 +20,7 @@ Data-informed interfaces, offline-first tools, and the details that make them fe
 - **CryptoVerse** — A market terminal with CoinLore data, market comparisons, and a historical returns calculator. [Live demo](https://cryptoverse-terminal.netlify.app/) · [Source](https://github.com/codesmash77/cryptoverse)
 - **VaultFlow** — A woodland-inspired budget tracker. The public build keeps its ledger in the browser. [Live demo](https://vaultflow-ledger.netlify.app/) · [Source](https://github.com/codesmash77/vaultflow)
 - **CalcXG** — A responsive scientific calculator with degree and radian modes, keyboard input, and calculation history. [Live demo](https://calcxg.netlify.app/) · [Source](https://github.com/codesmash77/CalcXG)
-- **PlotFlip** — Six pass-and-play party games, a 13,155-word library, and offline play after the first load. [Live demo](https://plotflip.netlify.app/)
+- **PlotFlip** — Twelve pass-and-play party games, a 13,155-word library, and offline play after the first load. [Live demo](https://plotflip.netlify.app/)
 
 ## Working stack
 
