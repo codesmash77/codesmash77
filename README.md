@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://codesmash77.netlify.app/">
-    <img src="./assets/about-eclipse-v14.svg" alt="codesmash77: full-stack product engineering, nine selected projects including Bot Trader Desk, and working stack. Click to explore the portfolio, or open the plain-text version below." width="640" />
+    <img src="./assets/about-eclipse-v15.svg" alt="codesmash77: full-stack product engineering, nine selected projects including Bot Trader Desk, and working stack. Click to explore the portfolio, or open the plain-text version below." width="640" />
   </a>
 </p>
 
